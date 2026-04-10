@@ -1,0 +1,4 @@
+# Paste the 3 lines below, then Ctrl+O → Enter → Ctrl+X
+flask==3.0.3
+redis==5.0.4
+gunicorn==22.0.0
